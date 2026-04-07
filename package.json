@@ -1,0 +1,10 @@
+{
+  "name": "gaming-monorepo",
+  "private": true,
+  "scripts": {
+    "dev:client": "npm run dev --prefix client",
+    "build:client": "npm run build --prefix client",
+    "docker:up": "docker compose up -d",
+    "docker:up:all": "docker compose --profile client up -d --build"
+  }
+}
